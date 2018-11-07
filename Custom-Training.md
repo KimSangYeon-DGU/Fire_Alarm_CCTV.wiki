@@ -1,1 +1,1 @@
-How to train custom dataset using TensorFlow Object detection API 
+How to train custom dataset using TensorFlow Object Detection API 
